@@ -1,0 +1,18 @@
+# Ambiente virtual e caches Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Segredos e variáveis de ambiente (usar .env.example como modelo)
+.env
+.env.local
+
+# Arquivos temporários / sistema
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx
+~$*.xlsx

@@ -1,0 +1,12 @@
+{
+  "arquivos_processados": {
+    "template_af5b1e0b6568449949a58d49e82b8a1997.csv": {
+      "sha256": "9259c560b575bb245dfb171af94a5959e3564e3c2bb353539290e35e5eff5865",
+      "processado_em": "2026-11-29 19:02:58 UTC",
+      "saida_excel": "",
+      "turbinas": 9,
+      "itens_detalhados": 1834,
+      "alertas_dq": 28
+    }
+  }
+}
