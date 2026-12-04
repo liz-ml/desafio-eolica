@@ -23,7 +23,7 @@ from etl import processar_pasta
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="ETL Incremental por Pasta — Inspeção Eletromecânica")
     parser.add_argument("--pasta-entrada", type=Path, default=Path("entrada_csv"), help="Pasta monitorada para novos CSVs")
-    parser.add_argument("--pasta-saida", type=Path, default=Path("dados_tratados/processados"), help="Pasta de saída dos Excels tratados")
+    parser.add_argument("--pasta-saida", type=Path, default=Path("dados_tratados"), help="Pasta de saída dos Excels tratados")
     parser.add_argument("--controle", type=Path, default=Path("dados_tratados/controle_ingestao.json"), help="Arquivo JSON de controle local")
     parser.add_argument("--destino", choices=["postgres", "excel", "ambos"], default="ambos", help="Destino da carga do ETL")
     parser.add_argument("--forcar", action="store_true", help="Reprocessa todos os CSVs da pasta mesmo os já registrados")

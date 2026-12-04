@@ -16,3 +16,9 @@ Thumbs.db
 *.tmp
 ~$*.docx
 ~$*.xlsx
+
+# Documentos de entrega, PDFs e imagens geradas
+*.pdf
+*.docx
+*.png
+graficos/
